@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --hc-navy: #0F172A;
+  --hc-orange: #F97316;
+  --hc-peach: #FFF0E6;
+  --hc-teal: #0D9488;
+}

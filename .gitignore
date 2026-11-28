@@ -1,0 +1,15 @@
+node_modules/
+target/
+dist/
+.expo/
+.vercel/
+uploads/
+web-build/
+*.log
+*.apk
+.env
+.env*.local
+.idea/
+*.iml
+.vscode/
+.DS_Store
