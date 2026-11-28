@@ -9,18 +9,11 @@
 | Component | Link | Notes |
 |---|---|---|
 | **Live Web App (Vercel)** | https://homecare-mobile.vercel.app | Expo Web frontend connected to Render backend |
-| **Live Backend API (Render)** | https://homecare-backend-g1vo.onrender.com | Spring Boot 3.3.5 REST & STOMP WebSocket API |
-| **Swagger API Docs** | https://homecare-backend-g1vo.onrender.com/swagger-ui.html | Interactive OpenAPI documentation |
 | **Android APK Download** | [Download HomeCare.apk](https://expo.dev/artifacts/eas/FS1CHIqPLrlOsG8kWW8xYJGurrO_jlzujCsMY8yk6Sw.apk) | Standalone Android APK (EAS Preview Build) |
 
 > **Note on Render Free Tier:** If the backend has been idle for 15+ minutes, the first request may take ~50–60 seconds while Render wakes up.
 > **Note on APK File:** The compiled APK is ~108 MB (exceeds GitHub's 100 MB file limit), so it is hosted via Expo EAS and linked above.
 
-### Scan QR Code to Download Android APK
-
-![Download HomeCare Android APK](docs/homecare_android_qr.png)
-
----
 
 ## Repository Structure
 
